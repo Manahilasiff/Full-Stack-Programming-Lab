@@ -1,0 +1,61 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6fb;
+    padding: 40px 20px;
+}
+
+/* Title Box */
+h1 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 28px;
+    background-color: #6c63ff;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: fit-content;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Cart Box */
+.cart-box {
+    background: #ffffff;
+    padding: 25px;
+    margin: 0 auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid #6c63ff;
+}
+
+/* Text inside cart */
+.cart-box p {
+    margin-bottom: 10px;
+    color: #444;
+    font-size: 15px;
+}
+
+/* Button */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6c63ff;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #5548d9;
+}
